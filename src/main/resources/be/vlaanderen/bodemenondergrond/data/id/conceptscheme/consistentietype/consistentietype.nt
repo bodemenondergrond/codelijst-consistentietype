@@ -80,4 +80,4 @@
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/consistentietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/consistentietype/versteend> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/consistentietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/consistentietype/zeerslap> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/consistentietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/consistentietype/zeerstijf> .
-<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/consistentietype> <http://www.w3.org/2004/02/skos/core#prefLabel> "Conceptschema consistentietype"@nl .
+<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/consistentietype> <http://www.w3.org/2004/02/skos/core#prefLabel> "Codelijst consistentietype"@nl .

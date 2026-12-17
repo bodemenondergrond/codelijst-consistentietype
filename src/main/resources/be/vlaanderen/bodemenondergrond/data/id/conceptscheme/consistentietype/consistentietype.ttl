@@ -123,4 +123,4 @@ concept:zeerstijf dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept
 conceptscheme:consistentietype dc:identifier "be.vlaanderen.bodemenondergrond.data.id.conceptscheme.consistentietype";
     a skos:ConceptScheme;
     skos:hasTopConcept concept:plastisch, concept:slap, concept:stevig, concept:stijf, concept:versteend, concept:zeerslap, concept:zeerstijf;
-    skos:prefLabel "Conceptschema consistentietype"@nl.
+    skos:prefLabel "Codelijst consistentietype"@nl.
